@@ -97,6 +97,7 @@ void main() {
       'oyun-domino-kosullari',
       'oyun-pim-cekme',
       'oyun-tuzakli-bilmeceler',
+      'oyun-kopru-ustasi',
     ]);
     expect(all.length, ids.length + 90);
     expect(all.toSet().length, all.length);

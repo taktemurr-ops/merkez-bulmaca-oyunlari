@@ -1,6 +1,6 @@
 # Bulmaca ve Sayı · Puzzles & Numbers (merkez-bulmaca-oyunlari)
 
-Bulmaca ailesinin **merkez uygulaması**: 88 bulmacayı ve 90 çeşidi tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [bulmaca-motoru](https://github.com/taktemurr-ops/bulmaca-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core).
+Bulmaca ailesinin **merkez uygulaması**: 89 bulmacayı ve 90 çeşidi tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [bulmaca-motoru](https://github.com/taktemurr-ops/bulmaca-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core).
 
 ## Günün Bulmacası (küresel günlük meydan okuma)
 
@@ -102,5 +102,6 @@ Menüdeki **Aile Turnuvası** (Parti ve Aile merkezinde ana sayfada da): aynı c
 | Domino Koşulları | [oyun-domino-kosullari](https://github.com/taktemurr-ops/oyun-domino-kosullari) |
 | Pim Çekme | [oyun-pim-cekme](https://github.com/taktemurr-ops/oyun-pim-cekme) |
 | Tuzaklı Bilmeceler | [oyun-tuzakli-bilmeceler](https://github.com/taktemurr-ops/oyun-tuzakli-bilmeceler) |
+| Köprü Ustası | [oyun-kopru-ustasi](https://github.com/taktemurr-ops/oyun-kopru-ustasi) |
 
 Test APK: https://github.com/taktemurr-ops/merkez-bulmaca-oyunlari/releases/download/test/merkez-bulmaca-oyunlari.apk

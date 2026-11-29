@@ -375,6 +375,10 @@ dependencies:
     git:
       url: https://github.com/taktemurr-ops/oyun-tuzakli-bilmeceler
       ref: 5144bd77e636fb924b56111551f1ed193a454022
+  oyun_kopru_ustasi:
+    git:
+      url: https://github.com/taktemurr-ops/oyun-kopru-ustasi
+      ref: 8f9addd278fdaea70e60734c4a3abd0627f8b1fb
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -392,7 +396,7 @@ dependency_overrides:
   bulmaca_motoru:
     git:
       url: https://github.com/taktemurr-ops/bulmaca-motoru
-      ref: b6e048d1cbe5fb43930286feb289de47792cf451
+      ref: 1004403194e629aaecb581d6466bbf64787f0682
 
 dev_dependencies:
   flutter_test:

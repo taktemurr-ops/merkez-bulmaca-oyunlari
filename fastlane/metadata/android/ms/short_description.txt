@@ -1,1 +1,1 @@
-88 teka-teki dalam satu aplikasi: sudoku, grid logik, menyusun dsb
+89 teka-teki dalam satu aplikasi: sudoku, grid logik, menyusun dsb
