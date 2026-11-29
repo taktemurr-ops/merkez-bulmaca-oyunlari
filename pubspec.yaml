@@ -378,7 +378,7 @@ dependencies:
   oyun_kopru_ustasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kopru-ustasi
-      ref: 8f9addd278fdaea70e60734c4a3abd0627f8b1fb
+      ref: fb5516ed8d44a3334a8160e133a54aacd09eb040
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
