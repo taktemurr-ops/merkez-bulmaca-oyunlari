@@ -1,1 +1,1 @@
-Sudoku, kakuro, resim mantığı, su sıralama: 89 bulmaca tek uygulamada.
+Sudoku, kakuro, resim mantığı, su sıralama: 90 bulmaca tek uygulamada.

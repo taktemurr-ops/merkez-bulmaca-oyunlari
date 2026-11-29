@@ -1,1 +1,1 @@
-89 puzzles, from sudoku and kakuro to nonograms, bridges and water sort. Every level is solver-checked, and each day brings one shared puzzle.
+90 puzzles, from sudoku and kakuro to nonograms, bridges and water sort. Every level is solver-checked, and each day brings one shared puzzle.
