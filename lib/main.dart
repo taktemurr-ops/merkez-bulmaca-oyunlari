@@ -33,6 +33,7 @@ import 'package:oyun_inci/oyun_inci.dart';
 import 'package:oyun_ip_cozme/oyun_ip_cozme.dart';
 import 'package:oyun_isik_yak/oyun_isik_yak.dart';
 import 'package:oyun_isiklari_sondur/oyun_isiklari_sondur.dart';
+import 'package:oyun_kacis_odasi/oyun_kacis_odasi.dart';
 import 'package:oyun_kakurasu/oyun_kakurasu.dart';
 import 'package:oyun_kakuro/oyun_kakuro.dart';
 import 'package:oyun_kara_kutu/oyun_kara_kutu.dart';
@@ -262,10 +263,12 @@ final hubConfig = HubConfig(
     pimCekmeConfig,
     tuzakliBilmeceConfig,
     kopruUstasiConfig,
+    kacisOdasiConfig,
   ],
   starters: ['oyun-sudoku', 'oyun-2048', 'oyun-nonogram'],
   groups: [sudokuPaketGroup, mantikArsivGroup],
   covers: const {
+    'oyun-kacis-odasi': GameCover('ek6escape'),
     'oyun-2048': GameCover('bz_2048'),
     'oyun-akvaryum': GameCover('bz_aquarium'),
     'oyun-altigen-siralama': GameCover('bz_hexstack'),
@@ -507,7 +510,7 @@ final hubConfig = HubConfig(
           'Trò rèn trí kinh điển',
           'Mga klasikong pampatalas ng isip',
         ],
-        ids: ['oyun-hanoi-kulesi', 'oyun-at-turu-ve-8-vezir', 'oyun-kod-kirici', 'oyun-sihirli-kup', 'oyun-tangram', 'oyun-yapboz', 'oyun-fizik-cizgi-bulmacasi', 'oyun-ip-cozme', 'oyun-cozme', 'oyun-tas-ziplatma', 'oyun-isiklari-sondur', 'oyun-cevir', 'oyun-pim-cekme', 'oyun-tuzakli-bilmeceler', 'oyun-kopru-ustasi']),
+        ids: ['oyun-hanoi-kulesi', 'oyun-at-turu-ve-8-vezir', 'oyun-kod-kirici', 'oyun-sihirli-kup', 'oyun-tangram', 'oyun-yapboz', 'oyun-fizik-cizgi-bulmacasi', 'oyun-ip-cozme', 'oyun-cozme', 'oyun-tas-ziplatma', 'oyun-isiklari-sondur', 'oyun-cevir', 'oyun-pim-cekme', 'oyun-tuzakli-bilmeceler', 'oyun-kopru-ustasi', 'oyun-kacis-odasi']),
   ],
 );
 

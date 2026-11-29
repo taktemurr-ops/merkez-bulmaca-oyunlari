@@ -379,6 +379,10 @@ dependencies:
     git:
       url: https://github.com/taktemurr-ops/oyun-kopru-ustasi
       ref: fb5516ed8d44a3334a8160e133a54aacd09eb040
+  oyun_kacis_odasi:
+    git:
+      url: https://github.com/taktemurr-ops/oyun-kacis-odasi
+      ref: 67209be954f5ef30ba57e3cedd1f196d5c640da2
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -396,7 +400,7 @@ dependency_overrides:
   bulmaca_motoru:
     git:
       url: https://github.com/taktemurr-ops/bulmaca-motoru
-      ref: 8fd9f3af65a2dc5796ad6cb8a1370eacd06567a1
+      ref: 52211a064d2257d70fc1bf0269648e8157cde8ab
 
 dev_dependencies:
   flutter_test:

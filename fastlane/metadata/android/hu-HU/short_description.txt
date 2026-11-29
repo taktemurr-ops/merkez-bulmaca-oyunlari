@@ -1,1 +1,1 @@
-89 rejtvény egy alkalmazásban: szudoku, logikai rácsok, válogatás és más
+90 rejtvény egy alkalmazásban: szudoku, logikai rácsok, válogatás és más

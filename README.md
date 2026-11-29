@@ -103,5 +103,6 @@ Menüdeki **Aile Turnuvası** (Parti ve Aile merkezinde ana sayfada da): aynı c
 | Pim Çekme | [oyun-pim-cekme](https://github.com/taktemurr-ops/oyun-pim-cekme) |
 | Tuzaklı Bilmeceler | [oyun-tuzakli-bilmeceler](https://github.com/taktemurr-ops/oyun-tuzakli-bilmeceler) |
 | Köprü Ustası | [oyun-kopru-ustasi](https://github.com/taktemurr-ops/oyun-kopru-ustasi) |
+| Kaçış Odası | [oyun-kacis-odasi](https://github.com/taktemurr-ops/oyun-kacis-odasi) |
 
 Test APK: https://github.com/taktemurr-ops/merkez-bulmaca-oyunlari/releases/download/test/merkez-bulmaca-oyunlari.apk

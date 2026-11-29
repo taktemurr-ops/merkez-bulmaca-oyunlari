@@ -1,1 +1,1 @@
-89 hlavolamů v jedné aplikaci: sudoku, logické mřížky, třídění a další
+90 hlavolamů v jedné aplikaci: sudoku, logické mřížky, třídění a další

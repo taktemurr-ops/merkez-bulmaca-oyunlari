@@ -1,1 +1,1 @@
-89 teka-teki dalam satu aplikasi: sudoku, kisi logika, menyortir, dll
+90 teka-teki dalam satu aplikasi: sudoku, kisi logika, menyortir, dll
