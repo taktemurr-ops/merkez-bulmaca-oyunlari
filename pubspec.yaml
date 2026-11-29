@@ -392,7 +392,7 @@ dependency_overrides:
   bulmaca_motoru:
     git:
       url: https://github.com/taktemurr-ops/bulmaca-motoru
-      ref: b6e048d1cbe5fb43930286feb289de47792cf451
+      ref: 8fd9f3af65a2dc5796ad6cb8a1370eacd06567a1
 
 dev_dependencies:
   flutter_test:
