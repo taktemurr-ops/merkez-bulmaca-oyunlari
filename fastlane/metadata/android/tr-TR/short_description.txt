@@ -1,1 +1,1 @@
-88 bulmaca tek uygulamada: sudoku, mantık ızgaraları, sıralama ve fazlası!
+Sudoku, kakuro, resim mantığı, su sıralama: 88 bulmaca tek uygulamada.
