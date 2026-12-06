@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 31230a8abe79cdc6f24c7ea22bf75b581312c191
+      ref: ab4669bc9da50de42ef3fbd84bf2a3de7b99d3dc
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_sudoku:
     git:
@@ -396,7 +396,7 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 31230a8abe79cdc6f24c7ea22bf75b581312c191
+      ref: ab4669bc9da50de42ef3fbd84bf2a3de7b99d3dc
   bulmaca_motoru:
     git:
       url: https://github.com/taktemurr-ops/bulmaca-motoru
