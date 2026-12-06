@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 4a1b380cf0c923fb007612eb7b0e3ac87531e485
+      ref: 49994b30254299f1850a9c093dda168a9580485a
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_sudoku:
     git:
@@ -396,11 +396,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 4a1b380cf0c923fb007612eb7b0e3ac87531e485
+      ref: 49994b30254299f1850a9c093dda168a9580485a
   bulmaca_motoru:
     git:
       url: https://github.com/taktemurr-ops/bulmaca-motoru
-      ref: 0e6e5ad0e27889157193d7c1989f36a3a1b3d7cf
+      ref: e3cdbe03ad901fe61a9c520ffa36f6395c0a864b
 
 dev_dependencies:
   flutter_test:
@@ -420,6 +420,32 @@ flutter:
     - assets/sfx/
     - assets/config/
     - assets/branding/
+    - assets/rd/
+  # Yeni tasarım yazı tipi (Fira Sans, SIL Open Font License 1.1; assets/fonts/FiraSans-OFL.txt).
+  fonts:
+    - family: RdFira
+      fonts:
+        - asset: assets/fonts/FiraSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/FiraSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/FiraSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/FiraSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/FiraSans-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/FiraSans-Black.ttf
+          weight: 900
+        - asset: assets/fonts/FiraSans-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/FiraSans-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: assets/fonts/FiraSans-BlackItalic.ttf
+          weight: 900
+          style: italic
 
 flutter_launcher_icons:
   android: true
