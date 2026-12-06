@@ -126,6 +126,11 @@ Widget _store({required RdDesign d, required Size box, required bool rtl, requir
 /// ve giriş ekranındaki çizim; yazı yok başka marka yok.
 Widget _feature({required RdDesign d, required String lang, required String title, required String tagline, required List<Widget Function(double)> arts}) {
   final p = d.p;
+  final bg = p.splash ?? p.bg;
+  // Açık temalı merkezlerde giriş zemini koyu olabilir: yazı rengi zemine göre seçilir.
+  final dark = bg.map((c) => c.computeLuminance()).reduce((a, b) => a + b) / bg.length < 0.35;
+  final titleColor = dark && p.text.computeLuminance() < 0.5 ? Colors.white : p.text;
+  final subColor = dark && p.sub.computeLuminance() < 0.5 ? Colors.white.withValues(alpha: 0.82) : p.sub;
   return Directionality(
     textDirection: Strings(lang).rtl ? TextDirection.rtl : TextDirection.ltr,
     child: OverflowBox(
@@ -157,7 +162,7 @@ Widget _feature({required RdDesign d, required String lang, required String titl
                       child: Text(title,
                           maxLines: 1,
                           style: TextStyle(
-                              color: p.text,
+                              color: titleColor,
                               fontSize: 34,
                               fontWeight: FontWeight.w900,
                               fontStyle: d.italic ? FontStyle.italic : FontStyle.normal,
@@ -166,7 +171,7 @@ Widget _feature({required RdDesign d, required String lang, required String titl
                     const SizedBox(height: 8),
                     Text(tagline,
                         maxLines: 3,
-                        style: TextStyle(color: p.sub, fontSize: 17, fontWeight: FontWeight.w600, height: 1.2, decoration: TextDecoration.none)),
+                        style: TextStyle(color: subColor, fontSize: 17, fontWeight: FontWeight.w600, height: 1.2, decoration: TextDecoration.none)),
                   ]),
                 ),
               ),
